@@ -1,7 +1,10 @@
-import React, {
+import {
   useEffect,
   useRef,
   useState,
+} from "react";
+
+import type {
   ChangeEvent,
   FormEvent,
 } from "react";
